@@ -30,7 +30,7 @@ Other calculations:
 sqlite3 experiment.db < o2vwork.sql          # whole walk
 ```
 
-Results for `test1`: About 605 heartbeats and 204 kJ over 283 seconds. Results for test2: About 476 heartbeats and 201 kJ over 305 seconds. As recorded, trial 1 shows about 27% more heartbeats but only 2% more modeled work than trial 2. The 2% is affected by the bad GPS point described below.
+Results for `test1`: About 605 heartbeats and 204 kJ over 283 seconds. Results for `test2`: About 476 heartbeats and 201 kJ over 305 seconds. As recorded, trial 1 shows about 27% more heartbeats but only 2% more modeled work than trial 2. The 2% is affected by the bad GPS point described below.
 
 ## Known limitations (found by auditing my own work)
 
