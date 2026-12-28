@@ -49,4 +49,4 @@ I recorded the walking data in experiment.db and wrote the SQL query (o2vwork.sq
 
 ## License
 
-GPL-3.0
+MIT
